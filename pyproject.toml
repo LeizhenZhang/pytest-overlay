@@ -29,6 +29,12 @@ classifiers = [
 Homepage = "https://github.com/LeizhenZhang/pytest-overlay"
 Issues = "https://github.com/LeizhenZhang/pytest-overlay/issues"
 
+Documentation = "https://leizhenzhang.github.io/pytest-overlay/"
+Changelog = "https://github.com/LeizhenZhang/pytest-overlay/blob/main/CHANGELOG.md"
+
+
+
+
 [project.scripts]
 pytest-overlay = "pytest_overlay.cli:main"
 
